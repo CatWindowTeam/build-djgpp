@@ -1,3 +1,5 @@
+# !we created this fork for personal usage!
+
 ## Building DJGPP cross compiler on Windows, Mac OSX, Linux and FreeBSD.
 
 build-djgpp : Build DJGPP cross compiler and binutils on Windows (MinGW/Cygwin), Mac OSX, Linux and FreeBSD.
@@ -67,33 +69,9 @@ To build DJGPP, just run :
 
 Currently supported gcc-version :
 
-* 4.7.3
-* 4.8.4
-* 4.8.5
-* 4.9.2
-* 4.9.3
-* 4.9.4
-* 5.1.0
-* 5.2.0
-* 5.3.0
-* 5.4.0
-* 5.5.0
-* 6.1.0
-* 6.2.0
-* 6.3.0
-* 6.4.0
-* 6.5.0
-* 7.1.0
-* 7.2.0
-* 7.3.0
-* 7.5.0
-* 8.3.0
-* 9.3.0
-* 10.1.0
-* 10.2.0
-* 10.3.0
 * 12.1.0
 * 12.2.0
+* 14.1.0
 
 For example, to build DJGPP for gcc 12.2.0 :
 
@@ -149,14 +127,6 @@ BASE_DIR/setenv.bat
 * stubedit
 * stubify
 
-### Successful build
-
-* OSX 10.12.5
-* Debian 7 (32bit)
-* Ubuntu 12 (64bit)
-* FreeBSD-10.2 (64bit)
-* Cygwin (32bit Windows XP)
-* MinGW (32bit Windows XP)
 
 ### Thanks
 
